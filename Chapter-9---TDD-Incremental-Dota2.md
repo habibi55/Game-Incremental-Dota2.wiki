@@ -1,28 +1,39 @@
 # Technical Design Document - Incremental Game
 
 ## Table Of Content
-**[Content Version History](https://github.com/fadhilhasbi/agt08-incrementalwithfirebase/wiki/Technical-Design-Document#technical-design-document---incremental-game)** <br>
+**[Content Version History](https://github.com/habibi55/Game-Incremental-Dota2/wiki/Chapter-9---TDD-Incremental-Dota2/_edit#table-of-content)** <br>
 **Table of Content**
 
-1. 1Introduction
-1. 2Technical Overview
-1. 2.1Target System Requirements
-1. 2.2Tools Used
-1. 2.3Engines & Middleware
-1. 2.4File Format
-1. 2.5Technical Code
-1. 3Technical Feature
-1. 3.1Feature A
-1. 3.2Feature B
-1. 4Technical Design
-1. 4.1System Architecture
-1. 4.2Class Diagram
-1. 4.3Database Diagram
-1. 5Administrative Data
-1. 5.1Server
-1. 5.2Database
-1. 5.3Other
-1. 6Reusable Codes
-1. 6.1FB Module
-1. 6.2Blablabla Module
-1. 7Other Notes
+
+## 1. Introduction
+Incremental Game merupakan sebuah casual game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk mempercepat progress. Game ini menggunakan elemen tap-tap yang menghasilkan gold untuk memperkaya player. 
+
+## 2.Technical Overview
+Incremental Game ditargetkan pada pemain game casual yang suka memainkan game yang simpel untuk mengisi waktu luangnya. Target utama game ini adalah untuk mengunlock semua resource yang dibutuhkan untuk meningkatkan progress. Pemain akan melakukan tap-tap pada koin untuk mempercepat penghasilan koin yang bisa digunakan untuk mengunlock dan mengupgrade resource yang ada.
+
+### 2.1 Target System Requirements
+### 2.2 Tools Used
+### 2.3 Engines & Middleware
+### 2.4 File Format
+### 2.5 Technical Code
+
+## 3. Technical Feature
+### 3.1 Feature A
+### 3.2 Feature B
+
+## 4. Technical Design
+### 4.1 System Architecture
+### 4.2 Class Diagram
+### 4.3 Database Diagram
+
+## 5. Administrative Data
+### 5.1 Server
+### 5.2 Database
+### 5.3 Other
+
+## 6. Reusable Codes
+### 6.1 FB Module
+### 6.2 Blablabla Module
+
+## 7. Other Notes
+

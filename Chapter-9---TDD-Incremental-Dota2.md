@@ -18,6 +18,8 @@ Game ini mengimplementasikan fitur-fitur:
 * Achievement for Unlock and Upgrade Resource
 * Fitur Save/Load User progress secara local dan cloud
 
+<br>
+
 ## 2.Technical Overview
 
 ### 2.1 Target System Requirements
@@ -26,32 +28,51 @@ Game ini mengimplementasikan fitur-fitur:
 
 ### 2.2 Tools Used
 
-![GG](file:///D:/Habibi/Agate/Game%20Programming/Chapter-9/Screenshot%202021-10-14%20154143.png)
+![Tool Used](https://github.com/habibi55/Image-TDD-Wiki/blob/master/2.2.png)
 
 ### 2.3 Engines & Middleware
 Game ini akan dibuat dengan menggunakan Unity2D game engine dan Firebase untuk Android/IOS platform
 
 ### 2.4 File Format
+![File Format](https://github.com/habibi55/Image-TDD-Wiki/blob/master/2.4.png)
 
 ### 2.5 Technical Code
+![Technical Code](https://github.com/habibi55/Image-TDD-Wiki/blob/master/2.5.png)
+
+<br>
 
 ## 3. Technical Feature
+
 ### 3.1 Feature A
+
 ### 3.2 Feature B
 
+<br>
 ## 4. Technical Design
-### 4.1 System Architecture
-### 4.2 Class Diagram
-### 4.3 Database Diagram
+### 4.1 Class Diagram
+### 4.2 Activity Diagram
+
+<br>
 
 ## 5. Administrative Data
 ### 5.1 Server
+![Server](https://github.com/habibi55/Image-TDD-Wiki/blob/master/5.1.png)
+
 ### 5.2 Database
-### 5.3 Other
+![Database](https://github.com/habibi55/Image-TDD-Wiki/blob/master/5.2.png)
+
+### 5.3 Project Account
+![Project](https://github.com/habibi55/Image-TDD-Wiki/blob/master/5.3.png)
+
+<br>
 
 ## 6. Reusable Codes
-### 6.1 FB Module
-### 6.2 Blablabla Module
+### 6.1 Progress Data Module
+6.2.1 Description
+Modul ini digunakan untuk mendaftar variabel apa saja yang perlu disimpan progressnya. Modul ini terdiri dari script UserProgressData.cs dan UserDataManager.cs
 
-## 7. Other Notes
+6.2.2 How to use
+Tambahkan script UserProgressData.cs untuk mendata variabel apa saja yang perlu disimpan. Kemudian tambahkan UserDataManager.cs untuk mengatur loading user progress data dari local maupun cloud dengan bantuan firebase
+
+
 

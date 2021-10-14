@@ -21,13 +21,18 @@ Game ini mengimplementasikan fitur-fitur:
 ## 2.Technical Overview
 
 ### 2.1 Target System Requirements
-Platform/OS: Android 4.1 API level 16
-Memory: 1GB RAM
+* Platform/OS: Android 4.1 API level 16
+* Memory: 1GB RAM
 
 ### 2.2 Tools Used
 
+![GG](file:///D:/Habibi/Agate/Game%20Programming/Chapter-9/Screenshot%202021-10-14%20154143.png)
+
 ### 2.3 Engines & Middleware
+Game ini akan dibuat dengan menggunakan Unity2D game engine dan Firebase untuk Android/IOS platform
+
 ### 2.4 File Format
+
 ### 2.5 Technical Code
 
 ## 3. Technical Feature

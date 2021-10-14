@@ -8,11 +8,24 @@
 ## 1. Introduction
 Incremental Game merupakan sebuah casual game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk mempercepat progress. Game ini menggunakan elemen tap-tap yang menghasilkan gold untuk memperkaya player. 
 
+### 1.1 Purpose & Objective
+Incremental Game ditargetkan pada pemain yang sedang ingin meluangkan waktunya jika mereka telah menyelesaikan pekerjaannya. Target utama dalam game ini adalah untuk mengumpulkan uang sebanyak mungkin guna menaikkan level resource serta melakukan unlock ke resource yang lebih tinggi untuk bisa mendapatkan gold yang lebih banyak lagi.Elemen-elemen di dalam game yaitu berupa gold, role, dan level role. Jika pemain dapat mengumpulkan gold sebanyak-banyaknya maka pemain dapat mengunlock dan mengupgrade resources yang ada di dalam game yang telah disebutkan sebelumnya sekaligus membuka achievement.
+
+### 1.2 Project Scope
+Game ini mengimplementasikan fitur-fitur:
+* Gold Increment by Tap & Auto
+* Unlock and Upgrade Resource (Level and Role)
+* Achievement for Unlock and Upgrade Resource
+* Fitur Save/Load User progress secara local dan cloud
+
 ## 2.Technical Overview
-Incremental Game ditargetkan pada pemain game casual yang suka memainkan game yang simpel untuk mengisi waktu luangnya. Target utama game ini adalah untuk mengunlock semua resource yang dibutuhkan untuk meningkatkan progress. Pemain akan melakukan tap-tap pada koin untuk mempercepat penghasilan koin yang bisa digunakan untuk mengunlock dan mengupgrade resource yang ada.
 
 ### 2.1 Target System Requirements
+Platform/OS: Android 4.1 API level 16
+Memory: 1GB RAM
+
 ### 2.2 Tools Used
+
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
 ### 2.5 Technical Code

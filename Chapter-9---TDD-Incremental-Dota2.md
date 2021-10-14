@@ -48,9 +48,13 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine dan Firebase untuk A
 ### 3.2 Feature B
 
 <br>
+
 ## 4. Technical Design
 ### 4.1 Class Diagram
+
 ### 4.2 Activity Diagram
+
+![Activity ](https://github.com/habibi55/Image-TDD-Wiki/blob/master/4.2.png)
 
 <br>
 

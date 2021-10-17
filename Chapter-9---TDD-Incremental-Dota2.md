@@ -1,8 +1,6 @@
 # Technical Design Document - Incremental Game
 
-## Table Of Content
-**[Content Version History](https://github.com/habibi55/Game-Incremental-Dota2/wiki/Chapter-9---TDD-Incremental-Dota2/_edit#table-of-content)** <br>
-**Table of Content**
+## Content Version History
 
 
 ## 1. Introduction

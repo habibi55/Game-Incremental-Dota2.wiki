@@ -1,7 +1,7 @@
 # Technical Design Document - Incremental Game
 
 ## Content Version History
-
+![CVH](https://github.com/habibi55/Image-TDD-Wiki/blob/master/1.png)
 
 ## 1. Introduction
 Incremental Game merupakan sebuah casual game dimana player bertujuan untuk mengupgrade setiap resource yang ada untuk mempercepat progress. Game ini menggunakan elemen tap-tap yang menghasilkan gold untuk memperkaya player. 
@@ -75,6 +75,7 @@ Tipe data boolean berfungsi sebagai kondisi iya atau tidak sedangkan enum diguna
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![CD](https://github.com/habibi55/Image-TDD-Wiki/blob/master/DC.jpg)
 
 ### 4.2 Activity Diagram
 

@@ -43,9 +43,35 @@ Game ini akan dibuat dengan menggunakan Unity2D game engine dan Firebase untuk A
 
 ## 3. Technical Feature
 
-### 3.1 Feature A
+### 3.1 Tap Screen
+Melakukan tap pada screen tap area untuk menambahkan gold
 
-### 3.2 Feature B
+* 3.1.1 Implementation 1 – Rect Transform <br>
+Gameobject tapArea menggunakan komponen rect tranform sebagai area tap,
+
+* 3.1.2 Implementation 2 – Text
+Gameobject tapArea menggunakan komponen text sebagai animasi jumlah text yang ditambahkan
+
+* 3.1.3 Selected Implementation
+Rect tranform dari unity digunakan untuk membuat sebuah area dari canvas dan text dari unity digunakan untuk menampilkan text dari gameobject tersebut
+
+### 3.2 Resource
+Resource berupa level yang berisi komponen button untuk melakukan upgrade serta unlock resource
+
+* 3.2.1 Implementation 1 – Button <br>
+Gameobject resource berisi komponen button sebagai fungsi untuk melakukan upgrade dan unlock
+
+* 3.2.2 Selected Implementation <br>
+Button dari unity digunakan sebagai tombol trigger untuk menaikkan level atau unlock resource
+
+## 3.3 Achievement <br>
+Jika pemain melakukan unlock pada resource tertentu maka akan muncul achievement terkait resource yang terunlock
+
+* 3.1.1 Implementation – Boolean, Enum <br>
+Pada gameobject resource akan ada boolean false dan jika sudah melakukan unlock makan boolean tersebut akan true. Dan juga enum untuk mengetahui jenis resource apa yang harus muncul achievementnya terhadap value dari jenis resource
+
+* 3.1.2 Selected Implementation <br>
+Tipe data boolean berfungsi sebagai kondisi iya atau tidak sedangkan enum digunakan untuk implementasi pengecekan achievement mana yang harus ditampilkan terhadap value
 
 <br>
 
